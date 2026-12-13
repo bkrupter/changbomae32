@@ -1,0 +1,15 @@
+{
+  "id": "/admin.html",
+  "name": "제32차 창보매 신청 관리",
+  "short_name": "창보매 관리",
+  "description": "제32차 창보매 되기 강의 신청 관리",
+  "start_url": "/admin.html",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f3f6fa",
+  "theme_color": "#244da8",
+  "icons": [
+    {"src": "/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "/icon-512.png", "sizes": "512x512", "type": "image/png"}
+  ]
+}
