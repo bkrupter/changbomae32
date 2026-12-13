@@ -3,7 +3,7 @@
   "name": "제32차 창보매 신청 관리",
   "short_name": "창보매 관리",
   "description": "제32차 창보매 되기 강의 신청 관리",
-  "start_url": "/admin.html",
+  "start_url": "/admin",
   "scope": "/",
   "display": "standalone",
   "background_color": "#f3f6fa",
